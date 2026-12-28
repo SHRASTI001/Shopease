@@ -1,0 +1,43 @@
+.about {
+  width: min(850px, 100%);
+  flex: 1;
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 96px) 24px;
+}
+
+.about h1 {
+  margin-bottom: 18px;
+  color: var(--color-primary-dark);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  letter-spacing: -0.07em;
+}
+
+.about p {
+  max-width: 680px;
+  margin-bottom: 14px;
+  color: var(--color-muted);
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.about h3 {
+  margin: 38px 0 14px;
+  font-size: 1.35rem;
+}
+
+.about ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about li {
+  padding: 16px 18px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 11px;
+  color: var(--color-primary-dark);
+  font-weight: 600;
+}
